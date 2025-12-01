@@ -1,0 +1,74 @@
+.main-form{
+    margin:  5px auto;
+}
+.form-field{
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 10px;
+}
+
+.form-field input{
+    border: 1px solid rgba(0, 0, 0, 0.5);
+    width: 200px;
+    height: 40px;
+    border-radius: 3px;
+}
+.form-field input:active{
+ border: none;
+}
+
+.form{
+    margin:  5px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.user-table{
+    margin: 10px 0px;
+    width: 100%;
+
+}
+th, td, tr {
+    height: 50px;
+    border: 2px solid rgba(0, 0, 0, 0.479);
+
+}
+tbody > tr:hover{
+    cursor: pointer;
+    background-color: rgb(124, 124, 124);
+    color: white;
+}
+
+.user-table th{
+    background-color: rgba(0, 225, 255, 0.438);
+
+}
+
+.formVisible{
+    padding: 80px;
+    position: absolute;
+    top: 0;
+    min-width: 100%;
+    background-color: rgba(63, 65, 65, 0.671);
+    min-height: 100%;
+}
+
+.formdata{
+    margin: 0px auto;
+    background-color: white;
+    font-weight: bold;
+    padding: 10px 0px;
+    border-radius: 10px;
+    width: 400px;
+    position: relative;
+}
+
+.form-close{
+    cursor: pointer;
+    position: absolute;
+    right: 0;
+    margin-right: 10px;
+    text-decoration: underline;
+}

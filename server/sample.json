@@ -1,0 +1,72 @@
+[
+  {
+    "id": 1,
+    "name": "John Doe",
+    "email": "john.doe@example.com",
+    "age": 28,
+    "city": "New York"
+  },
+  {
+    "id": 2,
+    "name": "Jane Smith",
+    "email": "jane.smith@example.com",
+    "age": 32,
+    "city": "Los Angeles"
+  },
+  {
+    "id": 3,
+    "name": "Michael Brown",
+    "email": "michael.brown@example.com",
+    "age": 25,
+    "city": "Chicago"
+  },
+  {
+    "id": 4,
+    "name": "Emily Johnson",
+    "email": "emily.johnson@example.com",
+    "age": 30,
+    "city": "Houston"
+  },
+  {
+    "id": 5,
+    "name": "David Wilson",
+    "email": "david.wilson@example.com",
+    "age": 27,
+    "city": "Phoenix"
+  },
+  {
+    "id": 6,
+    "name": "Sarah Miller",
+    "email": "sarah.miller@example.com",
+    "age": 29,
+    "city": "Philadelphia"
+  },
+  {
+    "id": 7,
+    "name": "Chris Davis",
+    "email": "chris.davis@example.com",
+    "age": 33,
+    "city": "San Antonio"
+  },
+  {
+    "id": 8,
+    "name": "Laura Martinez",
+    "email": "laura.martinez@example.com",
+    "age": 31,
+    "city": "San Diego"
+  },
+  {
+    "id": 9,
+    "name": "Daniel Garcia",
+    "email": "daniel.garcia@example.com",
+    "age": 26,
+    "city": "Dallas"
+  },
+  {
+    "id": 10,
+    "name": "Olivia Lee",
+    "email": "olivia.lee@example.com",
+    "age": 24,
+    "city": "San Jose"
+  }
+]
